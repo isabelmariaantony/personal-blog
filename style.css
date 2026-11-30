@@ -43,6 +43,9 @@ nav {
     display: flex;
     gap: 25px;
     flex-wrap: wrap;
+    /* week 2 added lines */
+    justify-content: center;
+    align-items: center;
 }
 
 nav a {
@@ -180,6 +183,10 @@ footer {
 /* Responsive styling for smaller screens */
 
 @media (max-width: 700px) {
+    /* week 2 added lines */
+    nav {
+    gap: 10px;
+    }
     .hero {
         flex-direction: column;
     }
