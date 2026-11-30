@@ -49,6 +49,9 @@ nav a {
     text-decoration: none;
     color: #c94b80;
     font-weight: bold;
+    /* week 2 added lines */
+    padding: 8px 12px;
+    border-radius: 15px;
 }
 
 nav a:hover {
@@ -127,6 +130,8 @@ section {
 
 .blog-card {
     background: #fff8fb;
+    /* week 2 added lines */
+    border: 1px solid #f5b2cb;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 5px 20px #d78ca330;
